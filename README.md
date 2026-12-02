@@ -4,6 +4,30 @@ Holly Support is an AI support agent for your existing Fernand or Help Scout hel
 
 Documentation: [holly.support/mcp](https://holly.support/mcp)
 
+## What you can do with it
+
+Ask in plain language and your assistant picks the tools. Anything that would reach a customer waits for a person to approve it in Holly.
+
+**Catch up on the queue.** Search live tickets and read whole conversations without opening the help desk.
+
+- "Find open tickets that mention refunds and summarize what each customer is asking for."
+- "Read the latest conversation with Acme and tell me what they are still waiting on."
+
+**Answer a customer from where you already work.** Draft the reply in Claude or VS Code. Holly returns an approval link, and nothing is sent until a person approves it in Holly.
+
+- "Read ticket 48213 and propose a reply that walks them through resetting their API key."
+- "Propose a reply to this ticket and mark the conversation resolved when it is sent."
+
+**Hand the investigation to Holly.** Holly investigates using the systems your team connected to it, such as Stripe, Sentry, PostHog, GitHub, and Linear. The work continues if you close the chat, so you can check back later.
+
+- "Ask Holly to investigate why the customer on ticket 48213 was charged twice."
+- "Check on that investigation and show me the findings and the reply Holly proposed."
+
+**Keep support and engineering in the same loop.** From your editor, find the tickets behind a bug and leave the support team an internal note. Notes never reach the customer.
+
+- "Search support for tickets about the CSV export timing out."
+- "Add an internal note to each of those tickets saying the fix in this branch ships tomorrow."
+
 | | |
 | --- | --- |
 | Transport | Streamable HTTP, hosted by Holly Support |
