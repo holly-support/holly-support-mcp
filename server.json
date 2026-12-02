@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.holly-support/holly-support-mcp",
+  "title": "Holly Support",
+  "description": "Search Fernand and Help Scout tickets, add notes, propose replies, and delegate to Holly Support.",
+  "websiteUrl": "https://holly.support/mcp",
+  "repository": {
+    "url": "https://github.com/holly-support/holly-support-mcp",
+    "source": "github"
+  },
+  "version": "0.4.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.holly.support/mcp"
+    }
+  ]
+}
